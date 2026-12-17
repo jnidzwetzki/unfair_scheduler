@@ -11,7 +11,7 @@ name: ci
 
 on:
   push:
-    branches: [main]
+    branches: [main, jan/ci-test-suite]
   pull_request:
   workflow_dispatch:
     inputs:
